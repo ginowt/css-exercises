@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calcolatrice Binaria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calcolatrice Binaria</h1>
+        <div class="calculator">
+            <div class="display">
+                <input type="text" id="display" readonly value="0">
+            </div>
+            <div class="inputs">
+                <div class="input-group">
+                    <label for="num1">Numero 1 (Binario):</label>
+                    <input type="text" id="num1" placeholder="Es: 1010" pattern="[01]*">
+                </div>
+                <div class="input-group">
+                    <label for="num2">Numero 2 (Binario):</label>
+                    <input type="text" id="num2" placeholder="Es: 0101" pattern="[01]*">
+                </div>
+            </div>
+            <div class="operators">
+                <button class="operator-btn" data-op="add">+ Addizione</button>
+                <button class="operator-btn" data-op="subtract">- Sottrazione</button>
+                <button class="operator-btn" data-op="multiply">× Moltiplicazione</button>
+                <button class="operator-btn" data-op="divide">÷ Divisione</button>
+            </div>
+            <div class="results">
+                <div class="result-item">
+                    <span class="result-label">Risultato (Binario):</span>
+                    <span class="result-value" id="result-binary">-</span>
+                </div>
+                <div class="result-item">
+                    <span class="result-label">Risultato (Decimale):</span>
+                    <span class="result-value" id="result-decimal">-</span>
+                </div>
+                <div class="result-item conversion">
+                    <span class="result-label">Num1 (Decimale):</span>
+                    <span class="result-value" id="num1-decimal">-</span>
+                </div>
+                <div class="result-item conversion">
+                    <span class="result-label">Num2 (Decimale):</span>
+                    <span class="result-value" id="num2-decimal">-</span>
+                </div>
+            </div>
+            <div class="controls">
+                <button class="control-btn" id="clear-btn">Cancella</button>
+            </div>
+        </div>
+        <div class="info">
+            <h2>Come usare:</h2>
+            <ul>
+                <li>Inserisci due numeri binari (solo 0 e 1)</li>
+                <li>Scegli l'operazione da eseguire</li>
+                <li>Il risultato verrà mostrato sia in binario che in decimale</li>
+            </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
